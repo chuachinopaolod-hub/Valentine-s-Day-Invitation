@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="./style.css">
+    <script src="script.js" defer></script>
+    <title>VALENTINE'S DAY INVITATION</title>
+</head>
+<body>
+<h1>Hi Wuvie, can I be your Valentine and your UPLB Feb Fair date?</h1>
+<article>
+    <div class="image"></div>
+    <div class="btns">
+        <button id="nooo">No:(</button>
+        <button id="YEESSSS">YES!</button>
+    </div>
+</article>
+
+<!-- Audio element to play the music -->
+<audio id="valentine-music">
+    <source src="img/Last Night on Earth.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<script>
+    // Get the audio element and the YES button
+    const audio = document.getElementById('valentine-music');
+    const yesButton = document.getElementById('YEESSSS');
+
+    // Add an event listener to the button
+    yesButton.addEventListener('click', function() {
+        audio.play(); // Start playing the music
+    });
+</script>
+
+</body>
+</html>
